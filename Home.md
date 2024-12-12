@@ -5,7 +5,7 @@ O NEEI gostaria de obter um orçamento para o desenvolvimento um sistema de soft
 [Lista de Utilizadores](Utilizadores)
 <br>
 [Lista de Funcionalidades](Funcionalidades)
-<br>
+<br><br>
 [Requisitos de Utilizador](RequisitosUtilizador)
 <br>
 [Requisitos de Sistemas](RequisitosSistema)
