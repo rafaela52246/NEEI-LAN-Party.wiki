@@ -1,4 +1,4 @@
 # Lista de Utilizadores
 
 Administrador<br>
-Utilizador
+Utilizador Geral
